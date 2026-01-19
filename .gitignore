@@ -1,8 +1,16 @@
 node_modules
 dist
 build
+
+# Compiled JS (from TypeScript)
 extension.js
 manager.js
+history.js
+prefs.js
 utils.js
-yarn.lock
-features.md
+
+# Generated files
+build-info.json
+schemas/gschemas.compiled
+package-lock.json
+*.zip

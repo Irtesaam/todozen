@@ -16,20 +16,6 @@
     background: rgba(255, 20, 20, 0.5);
 }
 
-.selectMultiple-btn {
-    padding: 10px;
-    border-radius: 50px;
-    width: 0;
-}
-
-.selectMultiple-btn:hover {
-    background: rgba(255, 20, 20, 0.3);
-}
-
-.selectMultiple-btn:active {
-    background: rgba(255, 20, 20, 0.5);
-}
-
 .copy-btn {
     padding: 10px;
     border-radius: 50px;
@@ -56,6 +42,23 @@
 
 .rename-btn:active {
     background: rgba(100, 149, 237, 0.5);
+}
+
+.link-btn {
+    padding: 10px;
+    border-radius: 50px;
+}
+
+.link-btn .btn-icon {
+    color: #3584e4;
+}
+
+.link-btn:hover {
+    background: rgba(53, 132, 228, 0.3);
+}
+
+.link-btn:active {
+    background: rgba(53, 132, 228, 0.5);
 }
 
 .item {
@@ -94,10 +97,6 @@
     height: 15px;
 }
 
-.task-label {
-    padding: 10px;
-}
-
 .toggle-completion-btn {
     border-radius: 50px;
     width: 22px;
@@ -124,14 +123,6 @@
     background-color: rgba(255, 69, 0, 0.2);
 }
 
-.task-entry {
-    height: 30px;
-    padding: 5px;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    background-color: rgba(255, 255, 255, 0.1);
-}
-
 /* Right-aligned action buttons container */
 .action-buttons-container {
     display: flex;
@@ -150,76 +141,13 @@
     width: 100%;
 }
 
-.task-label-container {
-    flex-grow: 1;
-    /* Allows this container to expand and fill available space */
-    flex-shrink: 1;
-    /* Allows this container to shrink if needed */
-    min-width: 0;
-    /* Prevents overflow issues with long text */
-    display: flex;
-    align-items: center;
-}
-
 .task-label {
     padding: 10px;
-    cursor: pointer;
-}
-
-.task-label:hover {
-    background-color: rgba(255, 255, 255, 0.05);
-    border-radius: 4px;
-}
-
-.selection-checkbox {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 22px;
-    height: 22px;
-    min-width: 22px;
-    min-height: 22px;
-    padding: 0;
-    border-radius: 50px;
-    background-color: rgba(255, 255, 255, 0.1);
-    border: 1px solid #ccc;
-    margin-right: 15px;
-}
-
-.selection-checkbox:hover {
-    background-color: rgba(255, 255, 255, 0.3);
-}
-
-.selection-checkbox .btn-icon {
-    color: #4a90e2;
-    width: 12px;
-    height: 12px;
 }
 
 .btn-icon {
     width: 15px;
     height: 15px;
-}
-
-.select-mode-btn {
-    padding: 8px;
-    border-radius: 50%;
-    width: auto;
-    min-width: 30px;
-    background-color: rgba(255, 255, 255, 0.1);
-    border: 1px solid #ccc;
-    margin-left: 5px;
-}
-
-.select-mode-btn:hover {
-    background-color: rgba(255, 255, 255, 0.3);
-}
-
-.bulk-action-toolbar {
-    background-color: rgba(255, 255, 255, 0.05);
-    border-radius: 5px;
-    margin: 5px 0;
-    justify-content: center;
 }
 
 .confirmation-item {
